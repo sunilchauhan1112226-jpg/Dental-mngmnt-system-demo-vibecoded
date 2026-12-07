@@ -1,0 +1,6 @@
+{
+  "name": "DentaNepal",
+  "description": "Multi-tenant dental clinic management, 32-tooth digital odontogram, NPR billing, and instant patient booking platform for dental clinics across Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
